@@ -32,15 +32,15 @@
 
 ## Featured Projects
 
-### [Shop Analytics Platform](https://github.com/aminebouaouda02/shop-analytics-platform)
+### [Shop Analytics Platform](https://github.com/Dev-Osin/shop-analytics-platform)
 E-commerce platform with sales analytics. Orders are stored by a Spring Boot API, displayed in a Next.js dashboard, and analysed with Apache Spark (revenue per category, best sellers).
 `Spring Boot` `Next.js` `Apache Spark` `PostgreSQL` `Docker`
 
-### [PFE Internship Manager](https://github.com/aminebouaouda02/pfe-internship-manager)
+### [PFE Internship Manager](https://github.com/Dev-Osin/pfe-internship-manager)
 Platform to manage PFE internship offers, student applications and supervisors, with statistics computed in Apache Spark.
 `Spring Boot` `Next.js` `Apache Spark` `PostgreSQL` `Docker`
 
-### [PFE Portfolio](https://github.com/aminebouaouda02/pfe-portfolio)
+### [PFE Portfolio](https://github.com/Dev-Osin/pfe-portfolio)
 My personal portfolio website, built with Next.js and TypeScript.
 `Next.js` `TypeScript`
 
