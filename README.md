@@ -57,7 +57,7 @@ Multi-threaded reconnaissance CLI that enumerates open TCP ports, active service
 
 ---
 
-*Student Developer Pack member — ENSAM Casablanca (Université Hassan II)*
+*Full-Stack Developer & Cybersecurity-focused Software Engineer — MARRAKECH*
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aminebouaouda02&color=blueviolet&style=flat" alt="Profile views" />
