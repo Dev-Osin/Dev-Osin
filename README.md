@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Amine Bouaouda</h1>
-<h3 align="center">Final-year engineering student at ENSAM Casablanca — I build full-stack web applications and data pipelines, and I'm currently looking for a PFE internship.</h3>
+<h1 align="center">Hi 👋, I'm Dev Osin </h1>
+<h3 align="center">Software engineer and app developer interested in cybersecurity, building practical web and mobile apps with security in mind.</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=900&lines=Hahaha+Welcom+in+My+space;Cyber+Security+%C2%B7+Software+Engineering+%C2%B7+Full+Stack+Developer;Python+%C2%B7+Next.js+%C2%B7+SQL+%C2%B7+Rust;Looking+for+a+PFE+internship" alt="Typing SVG" />
