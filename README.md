@@ -34,15 +34,15 @@
 
 ### [Web Vulnerability Scanner](https://github.com/Dev-Osin/shop-analytics-platform)
 Automated scanner to detect SQLi, XSS, and missing HTTP security headers with severity-based remediation reports.
-`Spring Boot` `Next.js` `Apache Spark` `PostgreSQL` `Docker`
+`Python` `Requests` `BeautifulSoup` `PostgreSQL` `OWASP`
 
 ### [Security Log Analyzer](https://github.com/Dev-Osin/pfe-internship-manager)
 Log parsing and intrusion-detection engine that flags SSH brute-force and scan attempts into a relational store.
-`Spring Boot` `Next.js` `Apache Spark` `PostgreSQL` `Docker`
+`Python` `SQL` `Regex` `Auth Logs` `Alerting`
 
 ### [Network Port Scanner](https://github.com/Dev-Osin/pfe-portfolio)
 Multi-threaded reconnaissance CLI that enumerates open TCP ports, active services, and subnet exposure.
-`Next.js` `TypeScript`
+`Python` `Sockets` `Threading` `TCP/IP` `Recon`
 
 ## GitHub Stats
 
