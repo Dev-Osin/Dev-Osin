@@ -32,16 +32,16 @@
 
 ## Featured Projects
 
-### [Shop Analytics Platform](https://github.com/Dev-Osin/shop-analytics-platform)
-E-commerce platform with sales analytics. Orders are stored by a Spring Boot API, displayed in a Next.js dashboard, and analysed with Apache Spark (revenue per category, best sellers).
+### [Web Vulnerability Scanner](https://github.com/Dev-Osin/shop-analytics-platform)
+Automated scanner to detect SQLi, XSS, and missing HTTP security headers with severity-based remediation reports.
 `Spring Boot` `Next.js` `Apache Spark` `PostgreSQL` `Docker`
 
-### [PFE Internship Manager](https://github.com/Dev-Osin/pfe-internship-manager)
-Platform to manage PFE internship offers, student applications and supervisors, with statistics computed in Apache Spark.
+### [Security Log Analyzer](https://github.com/Dev-Osin/pfe-internship-manager)
+Log parsing and intrusion-detection engine that flags SSH brute-force and scan attempts into a relational store.
 `Spring Boot` `Next.js` `Apache Spark` `PostgreSQL` `Docker`
 
-### [PFE Portfolio](https://github.com/Dev-Osin/pfe-portfolio)
-My personal portfolio website, built with Next.js and TypeScript.
+### [Network Port Scanner](https://github.com/Dev-Osin/pfe-portfolio)
+Multi-threaded reconnaissance CLI that enumerates open TCP ports, active services, and subnet exposure.
 `Next.js` `TypeScript`
 
 ## GitHub Stats
