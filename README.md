@@ -7,10 +7,10 @@
 
 ## About Me
 
-- 🔭 I'm currently building **Shop Analytics Platform** and **PFE Internship Manager** (see featured projects below)
+- 🔭 I'm currently building Secure Auth & API Gateway and Phishing Detection Tool (see featured projects below).
 - 🌱 I'm deepening my skills in **Spring Boot, Next.js and Apache Spark**
-- 🎯 Goal for this year: a PFE internship where I can work on a real product, end to end — API, frontend and data
-- 📫 How to reach me: by email at aminebouaouda01@gmail.com, or on LinkedIn (badges below)
+- 🎯 Goal for this year: a PFE internship where I can work on a real security solution, end to end — threat detection, vulnerability assessment, and incident response.
+- 📫 How to reach me: by email at hocinalhour@gmail.com, or on Discord (badges below)
 
 ## Connect With Me
 
