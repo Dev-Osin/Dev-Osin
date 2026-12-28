@@ -52,7 +52,7 @@ Multi-threaded reconnaissance CLI that enumerates open TCP ports, active service
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminebouaouda02&layout=compact&theme=radical" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev osin&layout=compact&theme=radical" alt="Top languages" />
 </p>
 
 ---
