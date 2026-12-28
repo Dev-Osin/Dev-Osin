@@ -47,7 +47,7 @@ Multi-threaded reconnaissance CLI that enumerates open TCP ports, active service
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dev-Osin&show_icons=true&theme=radical" alt="Dev Osin's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Dev-Osin&show_icons=true&theme=radical" alt="Dev-Osin's GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=Dev-Osin&theme=radical" alt="GitHub streak stats" />
 </p>
 
